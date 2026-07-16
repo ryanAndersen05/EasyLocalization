@@ -1,0 +1,11 @@
+{
+    "name": "EmptyHouseGames.EasyLocalization.Tests",
+    "references": [
+        "EmptyHouseGames.EasyLocalization"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

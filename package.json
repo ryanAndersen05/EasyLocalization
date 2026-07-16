@@ -1,0 +1,19 @@
+{
+	"name": "com.emptyhousegames.easylocalization",
+	"displayName":"Easy Localization",
+	"version": "0.1.0",
+	"unity": "2022.3",
+	"description": "An easy localization plugin tool to make menu UI and basic dialogue into localizable UI",
+	"dependencies": {
+		"com.unity.test-framework": "1.6.0",
+		"com.unity.textmeshpro": "5.0.0"
+	},
+	"author": {
+		"name": "Ryan Andersen",
+		"url": "http://www.emptyhousegames.com",
+		"email": "emptyhousegames@gmail.com"
+	},
+	"changelogUrl": "https://example.com/changelog.html",
+	"documentationUrl": "https://example.com/",
+	"licensesUrl": "https://example.com/licensing.html"
+}

@@ -1,0 +1,6 @@
+{
+    "name": "EmptyHouseGames.EasyLocalization",
+    "references": ["Unity.TextMeshPro"],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}
